@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Sam Garcia – Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            margin: 0;
+            padding: 2rem;
+            max-width: 900px;
+            margin-inline: auto;
+            line-height: 1.6;
+            background: #0b1020;
+            color: #f4f4f4;
+        }
+        header {
+            border-bottom: 1px solid #333;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        .tagline {
+            color: #9ca3af;
+            margin-top: 0.4rem;
+        }
+        a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        section {
+            margin-bottom: 2rem;
+        }
+        .project {
+            border: 1px solid #1f2933;
+            border-radius: 0.75rem;
+            padding: 1rem 1.25rem;
+            margin-bottom: 1rem;
+            background: #111827;
+        }
+        .project h3 {
+            margin-top: 0;
+            margin-bottom: 0.25rem;
+        }
+        .pill {
+            display: inline-block;
+            border-radius: 999px;
+            padding: 0.1rem 0.6rem;
+            font-size: 0.75rem;
+            background: #374151;
+            color: #e5e7eb;
+            margin-right: 0.3rem;
+            margin-bottom: 0.3rem;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Sam Garcia</h1>
+    <p class="tagline">Software engineer · Graphics programmer · Coffee-powered human</p>
+    <p>
+        <a href="mailto:samjgarcia99@gmail.com">Email</a> ·
+        <a href="https://github.com/samiotto" target="_blank">GitHub</a> ·
+        <a href="https://linkedin.com/in/sam-garcia-a77b77203" target="_blank">LinkedIn</a>
+    </p>
+</header>
+
+<section>
+    <h2>About</h2>
+    <p>
+        I’m a software engineer with a special interest in Vulkan, C/C++, and graphics programming, .
+        I like to solve complex problems through dynamic programming, currently experimenting with parastichy patterns
+        in Fibonacci spheres, procedural generation using Delaunay triangulation and A* path finding, and simulating
+        physics in a solar system.
+    </p>
+</section>
+
+<section>
+    <h2>Selected Projects</h2>
+
+    <article class="project">
+        <h3>Vulkan Engine</h3>
+        <p class="tagline">C/C++ •°·· Vulkan</p>
+        <p>
+            A Vulkan graphics renderer. Experimenting with Vulkan and how to interface with a computer's hardware.
+            Searches for a Vulkan capable GPU that supports the proper extensions, and then performs some basic rendering
+            tasks. Also supports both Windows and MacOS, swapping out extensions per platform.
+        </p>
+        <p>
+            <a href="https://github.com/Samiotto/VulkanEngine" target="_blank">GitHub</a>
+        </p>
+        <div>
+            <span class="pill">Vulkan</span>
+            <span class="pill">C/C++</span>
+            <span class="pill">Multiple OS support</span>
+            <span class="pill">Hardware interfacing</span>
+        </div>
+    </article>
+
+    <article class="project">
+        <h3>Fibonacci Sphere</h3>
+        <p class="tagline">Unity · C# · Procedural generation</p>
+        <p>
+            A Fibonacci Sphere generator, which is a method of generating spheres with very evenly dispersed points.
+            Unlike the traditional method, which uses Delaunay Triangulation to connect the points in O(nlogn) time, I
+            have developed a method that uses parastichy patterns to solve in O(n) time, and to my knowledge is a
+            novel approach. I took inspiration from a paper on parastichy patterns in sunflowers and pineapples.
+        </p>
+        <p>
+            <a href="https://www.rikuway.org/negi/K377360_C016.pdf" target="_blank">Inspiration material</a>
+        </p>
+        <p>
+            <a href="https://github.com/Samiotto/FibonacciSphere" target="_blank">View project on GitHub</a>
+        </p>
+        <div>
+            <span class="pill">Unity</span>
+            <span class="pill">C#</span>
+            <span class="pill">Procedural</span>
+        </div>
+    </article>
+
+    <article class="project">
+        <h3>Dungeon Generator</h3>
+        <p class="tagline">Delaunay · WFC · Pathfinding</p>
+        <p>
+            Experimental dungeon generator using Delaunay triangulation, Wave Function Collapse, and A*
+            to generate non-linear dungeons with interesting topology.
+        </p>
+        <p>
+            <a href="https://github.com/Game-Design-Programming-II/DungeonGenerator" target="_blank">View on GitHub</a>
+        </p>
+        <div>
+            <span class="pill">C#</span>
+            <span class="pill">Algorithms</span>
+            <span class="pill">Procedural</span>
+        </div>
+    </article>
+
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>
+        Want to chat about game dev, graphics, or coffee? Reach out at
+        <a href="mailto:samjgarcia99@gmail.com">samjgarcia99@gmail.com</a>.
+    </p>
+</section>
+</body>
+</html>
